@@ -2,7 +2,7 @@
 
 - 🎯 I’m currently studying in HUST - HaNoi University of Science and Technology, Viet Nam.
 - 🎯 My primary field of study and working is Cybersecurity and Secure Software Engineering.
-- 🌱 I’m currently learning Docker and SQL databases.
+- 🌱 I’m currently learning Java, Rust, Docker and SQL. 
 - 🤝 I’m looking to gaining more experience on DevSecOps and RedTeam operations.
 
 # 💫 About Me:
